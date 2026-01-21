@@ -1,0 +1,1 @@
+The To-Do Web App is a simple and interactive web application that helps users manage their daily tasks efficiently. Users can add, edit, delete, and mark tasks as completed. Each task can also have a specific date and time. The application uses LocalStorage to save tasks, ensuring data persistence even after refreshing the page.
